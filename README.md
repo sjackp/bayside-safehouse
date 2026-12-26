@@ -8,11 +8,25 @@ You lose the flat in Bayside when Chapter 3 ends. This mod gives it back, so you
 
 </div>
 
+<!-- photos -->
+![Jason on his phone in the kitchen of the Bayside flat](images/cover.jpg)
+<!-- /photos -->
+
 ## What this mod does
 - **Makes the flat yours again.** Jason and Lucia both own it, and the doors are unlocked.
 - **Puts it back to how they lived in it.** It's tidied up, with their things around.
 - **Lets you pick how it looks.** Lived in by Jason and Lucia, as you first found it, or after Boobie gets it back.
 - **Brings your partner to life there.** They do the things they'd do at a safehouse, instead of just standing around.
+
+<!-- photos -->
+| The building | Your partner at home |
+| --- | --- |
+| ![The apartment building in Bayside](images/building.jpg) | ![Jason having a coffee in the living room](images/jason-coffee.jpg) |
+
+| Living room | Bedroom |
+| --- | --- |
+| ![The living room of the Bayside flat](images/living-room.jpg) | ![The bedroom of the Bayside flat](images/bedroom.jpg) |
+<!-- /photos -->
 
 ## What you need
 
